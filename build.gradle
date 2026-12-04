@@ -2,7 +2,7 @@ plugins {
     id 'java-library'
     id 'eclipse'
     id 'idea'
-    id 'net.neoforged.moddev' version '2.0.141'
+    id 'net.neoforged.moddev' version '2.0.149'
 }
 
 // CI (siehe .github/workflows/build.yml) übergibt die Version aus dem Git-Tag per Env-Var,

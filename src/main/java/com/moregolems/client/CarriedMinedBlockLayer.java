@@ -34,11 +34,11 @@ public class CarriedMinedBlockLayer extends RenderLayer<MiningGolemRenderState, 
         // Hoeher (groesserer Torso) und weiter vorne (breitere Arme) als bei Endermans Werten
         // (0.6875 / -0.75) - noch nicht final abgestimmt, siehe Klassendoc.
         poseStack.translate(0.0F, 1.1F, -0.9F);
-        poseStack.mulPose(Axis.XP.rotationDegrees(20.0F));
-        poseStack.mulPose(Axis.YP.rotationDegrees(45.0F));
+        poseStack.rotateDegrees(Axis.XP, 20.0F);
+        poseStack.rotateDegrees(Axis.YP, 45.0F);
         poseStack.translate(0.25F, 0.1875F, 0.25F);
         poseStack.scale(-0.5F, -0.5F, 0.5F);
-        poseStack.mulPose(Axis.YP.rotationDegrees(90.0F));
+        poseStack.rotateDegrees(Axis.YP, 90.0F);
         carriedBlock.submit(poseStack, submitNodeCollector, lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor);
         poseStack.popPose();
     }
